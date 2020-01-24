@@ -1,7 +1,7 @@
 Welcome to the SOEN341-InsertName wiki!
 
 # Table of Contents
-1. Program Breakdown
+1. [Program Breakdown](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Program-Breakdown)
 2. Meeting Minutes
     1. [2020-01-23](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Meeting-Minutes-%5B2020-01-23%5D)
 
