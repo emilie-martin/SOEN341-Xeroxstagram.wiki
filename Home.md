@@ -1,1 +1,14 @@
 Welcome to the SOEN341-InsertName wiki!
+
+# Table of Contents
+1. Program Breakdown
+2. Meeting Minutes
+    1. [2020-01-23](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Meeting-Minutes-%5B2020-01-23%5D)
+
+#### Authors
+Simon Lim | @nasaku898  
+Minh-Tam Do | @mint47  
+Karin Kazarian | @Karin-kazarian  
+Luc Nguyen | @1999lucnguyen  
+Émilie Martin | @emilie-martin  
+Daniela Venute | @daniela-venuta
