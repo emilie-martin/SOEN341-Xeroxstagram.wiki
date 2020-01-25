@@ -80,7 +80,7 @@ Represent the user information (private)
 * Nb of following (Integer)
 * Nb of posts (Integer)
 * Biography/description (String)
-* User Model for following users (Foreign Key)
+* Array of followings (Array of User Model)
 
 ### Picture Model
 * Unique ID referring to a picture (Primary Key)
