@@ -73,7 +73,7 @@ Represent the user information (private)
 * First name (String)
 * Last name (String)
 * Birthday (String?)
-  * Profile (Profile Model)
+* Profile (Profile Model)
 
 ### Profile Model
 * Nb of followers (Integer)
