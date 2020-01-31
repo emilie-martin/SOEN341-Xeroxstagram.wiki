@@ -19,11 +19,12 @@
 * Posted pictures (+count)
 * Number of followers
 * Number of followed accounts
-* Unfollow another user
-
+* Get List of follower
+* Get List of following
+* Display name, display picture, biography/description
 ### Modify profile > `Account Service` 
 * Password, email, birthday
-* Display name, display picture, biography/description
+
 
 Database implementation done with MySQL and Hibernate (account identification)  
 
@@ -43,7 +44,7 @@ Database implementation done with MySQL and Hibernate (account identification)
 * Can retrieve comments
 * Keep track of date posted
 
-### Liking a picture `Like Service`
+### Liking a picture > `Like Service`
 * A user can like its own post
 * Other users can like other user’s pictures/posts
 * Allow users to offer different reactions (new feature? active Facebook feature)
