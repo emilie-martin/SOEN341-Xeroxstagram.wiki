@@ -51,7 +51,7 @@ Run these 3 commands:
 
 `grant all on {DATABASE_NAME}.* to '{USERNAME}'@'localhost';`
 
-For instance, if you want to create a database called `instagram` and a user with username 'instagram_admin' and password 'instagram', run:
+For instance, if you want to create a database called `instagram` and a user with username `instagram_admin` and password `instagram`, run:
 
 `create database instagram;`
 
