@@ -4,6 +4,7 @@ Welcome to the SOEN341-InsertName wiki!
 1. [Program Breakdown](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Program-Breakdown)
 2. Meeting Minutes
     1. [2020-01-23](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Meeting-Minutes-%5B2020-01-23%5D)
+3. [Setting up a Database](https://github.com/emilie-martin/SOEN341-InsertName/wiki/Setting-up-the-Database)
 
 #### Authors
 Simon Lim | @nasaku898  
