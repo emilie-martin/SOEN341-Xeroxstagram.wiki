@@ -1,0 +1,1 @@
+![Instagram Architecture Diagram](https://i.ibb.co/GcM4v8f/Soen341-Architectural-Diagram.jpg)
