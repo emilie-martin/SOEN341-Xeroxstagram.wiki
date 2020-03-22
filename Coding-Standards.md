@@ -3,7 +3,7 @@
 * Imports related to library imports, project file imports, and style sheet imports are separated by an empty line
 * Functional components are prioritized over class components
 * An empty line separates the imports from the exported default function
-* Class names are kebab-cased
+* Class names (found in the HTML elements of the `return()` statement) are kebab-cased
 * When writing functions, the opening curly brace is on the same line as the function name and arguments  
 ```
 function fctName() {  
