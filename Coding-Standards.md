@@ -4,6 +4,7 @@
 * Functional components are prioritized over class components
 * An empty line separates the imports from the exported default function
 * Class names (found in the HTML elements of the `return()` statement) are kebab-cased
+* 2-space tabbing
 * When writing functions, the opening curly brace is on the same line as the function name and arguments  
 ```
 function fctName() {  
@@ -16,6 +17,7 @@ function fctName() {
 * Imports are sorted alphabetically
 * Imports are associated by category and each category is separated by an empty line
 * Functions are camelCased
+* 4-space tabbing
 * When writing functions, the opening and closing curly brackets are the only character comprising their line  
 ```
 function fctName ()   
